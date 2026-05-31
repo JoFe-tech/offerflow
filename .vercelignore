@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.git/
+.DS_Store
+*.local
+*.log
+offerflow-local-vault.json
+.vite/
+
+# Generated diagnostics and local-only artifacts.
+offer-test-artifacts/
+offer-test-output/
+video-analysis/
