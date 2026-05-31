@@ -2,7 +2,7 @@
 
 OfferFlow is a workflow tool for small real estate operators who need to turn MLS exports into controlled offer workflows without losing auditability. It combines MLS intake, offer staging, contract/PDF generation, GoHighLevel handoff, duplicate-send safety checks, Supabase-backed production search/sync, and Buy Box CSV post-processing.
 
-The project is currently tailored to internal operations operations in South Florida, but the core patterns are reusable for other operators with similar MLS-to-offer workflows.
+The project is currently tailored to internal operations in South Florida, but the core patterns are reusable for other operators with similar MLS-to-offer workflows.
 
 ## What It Does
 
